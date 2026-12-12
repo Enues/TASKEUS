@@ -1,5 +1,7 @@
 # HOME PAGE
 
+![Home Page](./home.png)
+
 this page is seperated into three segments\
 ## Left Side
 ### User Name And Image 
@@ -26,3 +28,6 @@ this page is seperated into three segments\
 **wrapped in dark flame background**\
 [Click Here For Background Example](https://www.magnific.com/free-vector/realistic-blue-fire-smog-border-burning-flame-with-sparkles-bonfire-blaze-glowing-effect-shining-magic-flare-smoke-tongues-frame-design-3d_12208022.htm#fromView=keyword&page=2&position=1&uuid=48755f03-4ac0-4f53-b0a5-4018d3ad4f40&track=ais_hybrid&query=Dark+fire+background)\
 ### along side user tasks assigned by others
+
+
+[Click Here to see figma desgin](https://www.figma.com/design/TLLw0KRB4tMpQM3KxBh4ef/Untitled?node-id=24-242&p=f&t=6uEWOfUCphwFf02I-0)
